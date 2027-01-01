@@ -42,6 +42,27 @@
     "COFORGE": 2082.0,
     "BOSCHLTD": 53800.0
    }
+  },
+  {
+   "date": "2027-01-01",
+   "index": 25275.5,
+   "holdings": {
+    "LAURUSLABS": 2701.9,
+    "DIVISLAB": 13097.0,
+    "BHEL": 430.0,
+    "AUROPHARMA": 1913.2,
+    "PAYTM": 1708.0,
+    "RADICO": 4310.0,
+    "MCX": 4023.0,
+    "NYKAA": 388.25,
+    "SOLARINDS": 20400.0,
+    "TORNTPHARM": 5130.0,
+    "COFORGE": 2271.2,
+    "BOSCHLTD": 2880.0,
+    "LENSKART": 730.0,
+    "KALYANKJIL": 695.0,
+    "PNB": 141.2
+   }
   }
  ]
 }
